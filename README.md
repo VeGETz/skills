@@ -51,6 +51,14 @@ you're not a developer — the description triggers on that.
   explained, and replaced with the simple thing that actually fits a small project.
 - **Turns vague ideas into a brief.** A short intake conversation, then a written plan in your own words before
   any code gets written.
+- **Writes the project down before building it.** `AGENTS.md` plus a `specs/` folder — the brief, your data, your
+  screens, the stack and its costs, the roadmap, and a log of every decision. `CLAUDE.md` is a symlink to
+  `AGENTS.md`, so both names work and there's still only one file to keep straight.
+- **Runs as an orchestrator.** It plans and teaches; helper agents do the code writing, testing, reviewing, and
+  debugging. That keeps its memory free for your project instead of your source files, so one session lasts days
+  instead of an afternoon.
+- **Asks how much brainpower to spend,** in words that aren't model names: best-brain-for-everything, planner plus
+  fast helpers, or fast-for-everything. Changeable any time.
 - **Builds the smallest working version first,** so you see real data on a real screen early.
 - **Tells you the cost and the upkeep** before you commit to anything.
 
@@ -61,6 +69,8 @@ you're not a developer — the description triggers on that.
 | `skills/sensei/SKILL.md` | Core rules and workflows |
 | `skills/sensei/INTAKE.md` | Questions that turn a vague idea into a buildable brief |
 | `skills/sensei/STACK.md` | Default technology picks, when to deviate, rough costs |
+| `skills/sensei/PROJECT-DOCS.md` | `AGENTS.md` template, the `CLAUDE.md` symlink, the `specs/` layout |
+| `skills/sensei/ORCHESTRATION.md` | What to delegate, task brief template, how to ask about model tiers |
 | `skills/sensei/ANTIPATTERNS.md` | Complexity to refuse, with simple substitutes |
 | `skills/sensei/GLOSSARY.md` | Plain-language definitions |
 

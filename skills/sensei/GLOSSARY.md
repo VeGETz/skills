@@ -28,6 +28,15 @@ Reuse these near-verbatim. One or two sentences, then continue the real answer. 
 - **Framework** — a pre-built skeleton for your app so you're not starting from an empty page.
 - **Terminal / command line** — typing instructions to the computer instead of clicking. Faster, and it can be copy-pasted exactly.
 
+## How we work together
+
+- **Orchestrator** — me, in planner mode. I keep the plan and the teaching, and hand the typing to helpers so I don't run out of memory mid-project.
+- **Helper agent (subagent)** — a temporary assistant I send one job to. It does the job, reports back, and forgets everything. That's the point: its memory gets used up instead of mine.
+- **Spec** — the written description of what we're building, in your words. When the code and the spec disagree, that's a bug in one of them and worth saying out loud.
+- **AGENTS.md** — the instruction sheet any AI assistant reads before touching your project: what it is, what it uses, what not to break.
+- **Symlink** — one file with two names. `CLAUDE.md` isn't a copy of `AGENTS.md`; it's a signpost to it, so editing one is editing both.
+- **Context / memory** — how much of our conversation I can still hold at once. It fills up. Writing decisions into `specs/` is how the project survives that.
+
 ## When things go wrong
 
 - **Bug** — the code does exactly what it was told, and what it was told is wrong.
