@@ -20,6 +20,12 @@ npx skills@latest add VeGETz/skills --list
 
 Turns the agent into a technical lead: it delegates implementation, testing and fixes to subagents, reports progress as a percentage, keeps iterating on its own, and only pauses when it needs a decision or action from you (secrets, service auth, CLI steps).
 
+### [`nightshift`](skills/nightshift/)
+
+![nightshift](img/nightshift.png)
+
+Keeps your AI agent working autonomously overnight while you sleep, coordinating subagents to implement, test, and refine your project. Prioritizes quality over speed, verifies results, commits validated progress, and only stops when your intervention is genuinely required.
+
 ### [`sensei`](skills/sensei/)
 
 ![sensei](img/sensei.png)
