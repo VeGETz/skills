@@ -14,6 +14,12 @@ npx skills@latest add VeGETz/skills --list
 
 ## Skills
 
+### [`pioneer`](skills/pioneer/)
+
+![pioneer](img/pioneer.png)
+
+Using your agent to interview, clarify your requirement and setting up project scaffold including document structure, working rules
+
 ### [`orchestrator`](skills/orchestrator/)
 
 ![orchestrator](img/orchestrator.png)
