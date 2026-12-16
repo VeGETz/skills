@@ -16,6 +16,8 @@ npx skills@latest add VeGETz/skills --list
 
 ### [`orchestrator`](skills/orchestrator/)
 
+![orchestrator](img/orchestrator.png)
+
 Turns the agent into a technical lead: it delegates implementation, testing and fixes to subagents, reports progress as a percentage, keeps iterating on its own, and only pauses when it needs a decision or action from you (secrets, service auth, CLI steps).
 
 ### [`sensei`](skills/sensei/)
