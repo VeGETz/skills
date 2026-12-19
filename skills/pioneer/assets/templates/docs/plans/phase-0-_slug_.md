@@ -31,6 +31,9 @@
 
 ## Tests
 
+Per work item: `AGENTS.md` §8 tier 1 (targeted) only. Full suite + E2E
+(tier 3) once, at this phase's gate.
+
 - Unit: {{UNIT_COVERAGE}}
 - Integration/E2E (only if user-facing): {{COVERAGE}} + screenshots as evidence
 - Doc check: every command in README/AGENTS was actually run.

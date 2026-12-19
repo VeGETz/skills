@@ -45,9 +45,11 @@ Key decisions:
    `docs/architecture/README.md` or SKILL.md of pioneer) in the
    same change as code. A stale doc is a defect.
 2. **One fact, one owner.** Link to the owning doc; never restate it.
-3. **Verify, don't claim.** Run the exact commands in §8; report real
-   counts; state what you could not prove. Never claim what you did not run.
-4. **Keep the build green** between work items.
+3. **Verify, don't claim.** Run the right tier of §8 for the moment;
+   report the exact command and real counts; state what you could not
+   prove. Never claim what you did not run.
+4. **Keep the build green** between work items (build/typecheck + the
+   targeted tests of §8 tier 1 — not the full suite).
 5. **Checkpoint:** commit verified work with a message saying what and
    why. Never commit secrets, build output, or local data.
 6. **Security first:** no default passwords, no committed secrets, no
@@ -56,6 +58,13 @@ Key decisions:
    work. Stop only for: a real blocker needing the owner, an
    irreversible/security/cost decision, or a finished phase gate.
    Record assumptions in `docs/STATUS.md` instead of waiting.
+8. **Test budget — golden rule: never spend more time testing than
+   implementing.** Test only what the change can break (§8 tier 1/2).
+   The full suite and E2E (§8 tier 3) run **only at a phase gate** or
+   when the owner asks — never per work item, per sub-agent, or "just
+   to be safe". Do not re-run tests another agent already ran and
+   reported with exact command + counts; spot-check by re-running those
+   specific tests only.
 
 ### Documentation rules (non-negotiable)
 
@@ -72,10 +81,20 @@ and keep STATUS lean (<~350 lines).
 
 ## 8. Build and test
 
-No code exists yet (documentation scaffold, {{DATE}}). Phase 0 defines
-the exact build/test commands here — replace this section then, and
-paste real counts into `docs/STATUS.md`. Until then the only checks
-are the doc-consistency checks in `docs/STATUS.md`.
+No code exists yet (documentation scaffold, {{DATE}}). Phase 0 fills the
+commands and typical durations below and pastes real counts into
+`docs/STATUS.md`. Until then the only checks are the doc-consistency
+checks in `docs/STATUS.md`.
+
+| Tier | When | What | Command | Typical time |
+|---|---|---|---|---|
+| 1 — Targeted | Every change / work item | Build or typecheck + tests for the files/modules touched (and their direct dependents) | `{{TARGETED_TEST_COMMAND}}` | minutes |
+| 2 — Affected area | Change touches shared code (schema, auth, config, public API, cross-module contract) | Full suite of the affected module(s)/package(s); no E2E | `{{AREA_TEST_COMMAND}}` | {{AREA_TIME}} |
+| 3 — Full gate | **Phase gate only**, or owner asks | Full suite + E2E, once | `{{FULL_TEST_COMMAND}}` | {{FULL_TIME}} |
+
+Gate failure loop: fix → re-run only the failing tests (tier 1) → re-run
+tier 3 once more only if the fix touched shared code. Never loop the
+full suite to chase one failure.
 
 ## 9. Current state
 

@@ -35,7 +35,9 @@ for adding a {{thing}} without missing the second and third places.
 
 ## Review and verification bar
 
-1. Build + full test suites pass (exact commands above); report real counts.
+1. Build passes and the right test tier passes (`AGENTS.md` §8): tier 1
+   per change, tier 2 if shared code changed, tier 3 (full + E2E) only
+   at a phase gate. Report exact command and real counts.
 2. The owning doc is updated in the same change.
 3. `docs/STATUS.md` updated before/after the work item.
 4. Never claim a test/run you did not execute; state what is unproven.

@@ -14,7 +14,7 @@ Date: {{DATE}} · Branch/commit: `{{SHA}}` · Tag (if any): `phase-0`
 |---|---|
 | {{CRITERION}} | {{EVIDENCE}} |
 
-## Required commands (all run at gate)
+## Required commands (all run at gate — the only full-suite + E2E run of the phase)
 
 ```bash
 {{VERIFY_COMMANDS}}
